@@ -7,3 +7,4 @@ def test_home():
 
     assert response.status_code == 200
     assert response.json["message"] == "Hello PB1"
+# Testi ir salaboti un strada veiksmigi
