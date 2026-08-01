@@ -14,4 +14,3 @@ EXPOSE 5000
 
 # 4. Palaižam īsto failu (app.py, nevis server.py)
 CMD ["python", "app.py"]
-
